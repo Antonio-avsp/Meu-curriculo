@@ -1,0 +1,121 @@
+:root {
+    --primary-color: #2563eb;
+    --text-color: #1f2937;
+    --bg-color: #f3f4f6;
+    --card-bg: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    text-align: center;
+    border-bottom: 2px solid var(--bg-color);
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+}
+
+.subtitle {
+    font-weight: 600;
+    color: #4b5563;
+    margin-bottom: 10px;
+}
+
+.contact-info {
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.contact-info a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    border-left: 4px solid var(--primary-color);
+    padding-left: 10px;
+    margin-bottom: 15px;
+    color: var(--primary-color);
+}
+
+.project {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #e5e7eb;
+    border-radius: 5px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-tag {
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+ul {
+    list-style-position: inside;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+    header h1 {
+        font-size: 1.8rem;
+    }
+}
+
+.profile-pic {
+    width: 150px;         /* Largura da foto */
+    height: 150px;        /* Altura da foto */
+    border-radius: 50%;   /* Deixa a foto redonda */
+    object-fit: cover;    /* Garante que a foto não fique esticada */
+    border: 3px solid var(--primary-color); /* Uma borda azul em volta */
+    margin-bottom: 15px;
+}
