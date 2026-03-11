@@ -119,3 +119,8 @@ li {
     border: 3px solid var(--primary-color); /* Uma borda azul em volta */
     margin-bottom: 15px;
 }
+
+.fa-whatsapp {
+    color: #25D366; /* Verde oficial do WhatsApp */
+    margin-right: 5px;
+}
